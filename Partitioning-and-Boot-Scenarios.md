@@ -1,6 +1,6 @@
 # Partitioning and Boot Scenarios for CSMWrap
 
-This page outlines various methods and considerations for partitioning your storage and setting up CSMWrap to boot legacy operating systems. It combines user-contributed methods with general best practices, particularly drawing from scenarios involving MBR-formatted disks and BIOS/GPT booting for Linux.
+This page outlines various methods and considerations for partitioning your storage and setting up CSMWrap to boot legacy operating systems. It is sourced from user-contributed methods with general best practices, particularly drawing from scenarios involving MBR-formatted disks and BIOS/GPT booting for Linux.
 
 **Key UEFI Settings (Recap):**
 *   **Secure Boot:** MUST be DISABLED.
