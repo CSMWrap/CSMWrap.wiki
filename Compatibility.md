@@ -8,7 +8,7 @@ This page aims to be a community-driven list of hardware, software, and firmware
 
 When reporting compatibility, please try to include:
 
-*   **CSMWrap Version:** (e.g., Git commit hash or release version; if unspecified, assume latest as of June 1, 2025)
+*   **CSMWrap Version:** (e.g., Git commit hash or release version)
 *   **System Type:** (Desktop, Laptop, Tablet, VM)
 *   **Motherboard/System Manufacturer & Model:**  
 *   **CPU:**  
