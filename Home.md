@@ -6,7 +6,7 @@ This project aims to bridge the gap for users and developers who need to run ope
 
 ## Features
 
-*   **Legacy BIOS Emulation:** Provides INT 10h (video), INT 13h (disk), and other essential BIOS interrupts.
+*   **Legacy BIOS Environment:** Provides INT 10h (video), INT 13h (disk), and other essential BIOS interrupts.
 *   **SeaBIOS CSM Integration:** Utilizes a specially compiled SeaBIOS CSM (Csm16.bin) for core compatibility logic.
 *   **SeaVGABIOS for Video:** Includes SeaVGABIOS for VESA VBE support, initialized using information from EFI GOP.
 *   **E820 Memory Mapping:** Constructs an E820 memory map compatible with legacy OSes, derived from the UEFI memory map.
