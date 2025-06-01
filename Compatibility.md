@@ -11,7 +11,7 @@ When reporting compatibility, please try to include:
 *   **CSMWrap Version:** (e.g., Git commit hash or release version)
 *   **System Type:** (Desktop, Laptop, Tablet, VM)
 *   **Motherboard/System Manufacturer & Model:**  
-*   **CPU:**  
+*   **CPU:** (Your CPU)
 *   **GPU:** (Crucial for VBIOS/display issues)  
 *   **UEFI Firmware Version:**  
 *   **Key UEFI Settings:**  
